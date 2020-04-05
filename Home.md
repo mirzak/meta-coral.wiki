@@ -18,7 +18,7 @@ On the device go to the examples directory:
 cd /usr/share/edgetpu/examples
 ```
 
-Run the `classify_image.py` example:
+Run the `classify_image.py` examples:
 
 ```bash
 python3 classify_image.py \
