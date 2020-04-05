@@ -25,4 +25,14 @@ python3 classify_image.py \
     --model models/mobilenet_v2_1.0_224_inat_bird_quant_edgetpu.tflite \
     --label models/inat_bird_labels.txt \
     --image images/parrot.jpg
+
+python3 classify_image.py \
+    --model models/mobilenet_v2_1.0_224_inat_bird_quant_edgetpu.tflite \
+    --label models/inat_bird_labels.txt \
+    --image images/owl.jpg
+
+python3 classify_image.py \
+    --model models/mobilenet_v1_1.0_224_quant.tflite \
+    --label models/imagenet_labels.txt \
+    --image images/hot_dog.jpg
 ```
