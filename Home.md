@@ -5,7 +5,11 @@ Welcome to the meta-coral wiki!
 Include the following in your build:
 
 ```bash
-IMAGE_INSTALL_append = " python3-edgetpu python3-edgetpu-examples python3-edgetpuvision"
+IMAGE_INSTALL_append = " \
+    python3-edgetpu \
+    python3-edgetpu-examples \
+    python3-edgetpuvision \
+"
 ```
 
 On the device go to the examples directory:
