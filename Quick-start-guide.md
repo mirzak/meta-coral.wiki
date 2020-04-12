@@ -49,7 +49,7 @@ echo 'BBLAYERS += "${BSPDIR}/sources/meta-clang"' >> conf/bblayers.conf
 Add the `meta-coral-bsp` layer to bblayers.conf:
 
 ```bash
-echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral-bsp"' >> conf/bblayers.conf
+echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral/meta-coral-bsp"' >> conf/bblayers.conf
 ```
 
 ## Build and test base setup
@@ -102,7 +102,7 @@ https://github.com/mirzak/meta-coral/issues/26 fore more information.**
 Add the `meta-coral-demo` layer to bblayers.conf:
 
 ```bash
-echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral-demo"' >> conf/bblayers.conf
+echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral/meta-coral-demo"' >> conf/bblayers.conf
 ```
 
 Build the demo image:
