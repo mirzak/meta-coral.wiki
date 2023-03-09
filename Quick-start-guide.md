@@ -29,8 +29,7 @@ You should also add the following to your .bashrc or equivalent, for convenience
 PATH=${PATH}:~/bin
 ```
 
-
-### Setup environment 
+### Setup enviroment
 
 Create directory where you want to store the environment and change the shell
 to that location:
@@ -81,7 +80,7 @@ Add the `meta-coral-bsp` layer to bblayers.conf:
 echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral/meta-coral-bsp"' >> conf/bblayers.conf
 ```
 
-## Build and test base setup
+### Build and test base setup
 
 Add `python3-edgetpu-examples` to your build:
 
