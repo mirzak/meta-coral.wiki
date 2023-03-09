@@ -77,7 +77,7 @@ echo 'BBLAYERS += "${BSPDIR}/sources/meta-clang"' >> conf/bblayers.conf
 Add the `meta-coral-bsp` layer to bblayers.conf:
 
 ```bash
-echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral/meta-coral-bsp"' >> conf/bblayers.conf
+echo 'BBLAYERS += "${BSPDIR}/sources/meta-coral/meta-coral"' >> conf/bblayers.conf
 ```
 
 ### Build and test base setup
