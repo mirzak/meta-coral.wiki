@@ -3,6 +3,35 @@
 As this layer depends on the Freescale/NXP BSP we can utilize the base setup
 from there.
 
+### Repo tool
+
+Create directory for repo
+
+```sh
+mkdir ${HOME}/bin
+```
+
+Fetch the repo script
+
+```sh
+curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > ${HOME}/bin/repo
+```
+
+Set the executable bit
+
+```sh
+chmod a+x ${HOME}/bin/repo
+```
+
+You should also add the following to your .bashrc or equivalent, for convenience.
+
+```sh
+PATH=${PATH}:~/bin
+```
+
+
+### Setup enviroment and start baking
+
 Create directory where you want to store the environment and change the shell
 to that location:
 
