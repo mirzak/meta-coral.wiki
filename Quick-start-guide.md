@@ -30,7 +30,7 @@ PATH=${PATH}:~/bin
 ```
 
 
-### Setup enviroment and start baking
+### Setup environment 
 
 Create directory where you want to store the environment and change the shell
 to that location:
