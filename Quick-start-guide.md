@@ -13,7 +13,7 @@ mkdir coral && cd coral
 Initialize repo manifest:
 
 ```bash
-repo init -u https://github.com/Freescale/fsl-community-bsp-platform -b zeus
+repo init -u https://github.com/Freescale/fsl-community-bsp-platform -b master
 ```
 
 Fetch layers in manifest:
@@ -25,13 +25,13 @@ repo sync
 Clone `meta-clang`:
 
 ```bash
-git clone https://github.com/kraj/meta-clang.git sources/meta-clang -b zeus
+git clone https://github.com/kraj/meta-clang.git sources/meta-clang -b master
 ```
 
 Clone `meta-coral`:
 
 ```bash
-git clone https://github.com/mirzak/meta-coral.git sources/meta-coral -b zeus
+git clone https://github.com/mirzak/meta-coral.git sources/meta-coral -b master
 ```
 
 Setup the environment:
